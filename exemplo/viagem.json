@@ -1,0 +1,102 @@
+{
+  "destino": "Lisboa, Portugal",
+  "documentos": [
+    {
+      "nome": "Passaporte",
+      "validade": "2027-05-10"
+    },
+    {
+      "nome": "CNH",
+      "validade": "2030-03-01"
+    },
+    {
+      "nome": "Cartão de vacinação",
+      "validade": "2026-12-01"
+    }
+  ],
+  "partida": "2027-01-20",
+  "referencia": "2026-12-15",
+  "retorno": "2027-01-30",
+  "roteiro": [
+    {
+      "data": "2027-01-20",
+      "local": "Alfama",
+      "titulo": "Chegada e check-in na hospedagem"
+    },
+    {
+      "data": "2027-01-21",
+      "local": "Alfama",
+      "titulo": "Castelo de São Jorge e Alfama a pé"
+    },
+    {
+      "data": "2027-01-23",
+      "local": "Sintra",
+      "titulo": "Bate-volta a Sintra"
+    },
+    {
+      "data": "2027-01-26",
+      "local": "Belém",
+      "titulo": "Mosteiro dos Jerónimos e pastéis"
+    },
+    {
+      "data": "2027-01-30",
+      "local": "Aeroporto Humberto Delgado",
+      "titulo": "Voo de volta"
+    },
+    {
+      "data": "2027-02-02",
+      "local": "Porto",
+      "titulo": "Passeio de barco no Douro"
+    }
+  ],
+  "tarefas": [
+    {
+      "categoria": "documento",
+      "dias_antes": 45,
+      "feita": false,
+      "titulo": "Conferir validade do passaporte"
+    },
+    {
+      "categoria": "reserva",
+      "dias_antes": 40,
+      "feita": true,
+      "titulo": "Reservar hospedagem em Alfama"
+    },
+    {
+      "categoria": "saude",
+      "dias_antes": 35,
+      "feita": false,
+      "titulo": "Comprar seguro viagem"
+    },
+    {
+      "categoria": "dinheiro",
+      "dias_antes": 30,
+      "feita": false,
+      "titulo": "Avisar o banco e separar euros"
+    },
+    {
+      "categoria": "saude",
+      "dias_antes": 20,
+      "feita": true,
+      "titulo": "Revisar vacinas e remédios da mala"
+    },
+    {
+      "categoria": "documento",
+      "data": "2027-01-15",
+      "feita": false,
+      "titulo": "Imprimir reservas e roteiro"
+    },
+    {
+      "categoria": "check-in",
+      "dias_antes": 2,
+      "feita": false,
+      "titulo": "Check-in online do voo de ida"
+    },
+    {
+      "categoria": "mala",
+      "dias_antes": 1,
+      "feita": false,
+      "titulo": "Montar a mala de mão"
+    }
+  ]
+}
