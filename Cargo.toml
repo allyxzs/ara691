@@ -1,0 +1,18 @@
+[package]
+name = "ara691"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 691 Automações de Viagem — check-in, documentos e roteiro preparados no automático, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara691"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara691"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
