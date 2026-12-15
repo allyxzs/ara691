@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" font-family="Georgia, serif">
+<rect width="720" height="400" fill="#f3e7d3"/>
+<rect x="18" y="14" width="684" height="372" rx="26" fill="none" stroke="#7c4f24" stroke-width="5" stroke-dasharray="10 7"/>
+<text x="40" y="52" font-size="24" fill="#2b2118">ARA 691 — Automações de Viagem</text>
+<text x="40" y="80" font-size="15" fill="#6a5a44">demo local (Lisboa): 8 tarefas · 25% prontas · 36 dias até a partida · 13 lembretes</text>
+<ellipse cx="86" cy="129" rx="46" ry="15" fill="#2e7d6b"/>
+<text x="86" y="134" font-size="13" fill="#fff8e6" text-anchor="middle">feita</text>
+<rect x="150" y="118" width="200" height="22" rx="11" fill="#2e7d6b"/>
+<text x="362" y="134" font-size="15" fill="#2b2118">2</text>
+<ellipse cx="86" cy="167" rx="46" ry="15" fill="#b5533c"/>
+<text x="86" y="172" font-size="13" fill="#fff8e6" text-anchor="middle">vencida</text>
+<rect x="150" y="156" width="100" height="22" rx="11" fill="#b5533c"/>
+<text x="262" y="172" font-size="15" fill="#2b2118">1</text>
+<ellipse cx="86" cy="205" rx="46" ry="15" fill="#c9932b"/>
+<text x="86" y="210" font-size="13" fill="#fff8e6" text-anchor="middle">hoje</text>
+<rect x="150" y="194" width="0" height="22" rx="11" fill="#c9932b"/>
+<text x="162" y="210" font-size="15" fill="#2b2118">0</text>
+<ellipse cx="86" cy="243" rx="46" ry="15" fill="#d97b29"/>
+<text x="86" y="248" font-size="13" fill="#fff8e6" text-anchor="middle">próxima</text>
+<rect x="150" y="232" width="100" height="22" rx="11" fill="#d97b29"/>
+<text x="262" y="248" font-size="15" fill="#2b2118">1</text>
+<ellipse cx="86" cy="281" rx="46" ry="15" fill="#3a6ea5"/>
+<text x="86" y="286" font-size="13" fill="#fff8e6" text-anchor="middle">ok</text>
+<rect x="150" y="270" width="400" height="22" rx="11" fill="#3a6ea5"/>
+<text x="562" y="286" font-size="15" fill="#2b2118">4</text>
+<text x="40" y="352" font-size="14" fill="#6a5a44">tarefas por status na referência 2026-12-15</text>
+</svg>

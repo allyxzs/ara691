@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" font-family="Georgia, serif">
+  <rect width="240" height="240" rx="36" fill="#22333a"/>
+  <path d="M78 62 a42 34 0 0 1 84 0" fill="none" stroke="#4a2f18" stroke-width="13"/>
+  <rect x="92" y="18" width="56" height="20" rx="10" fill="#6b4423" stroke="#4a2f18" stroke-width="3"/>
+  <rect x="30" y="62" width="180" height="146" rx="26" fill="#7c4f24" stroke="#4a2f18" stroke-width="6"/>
+  <rect x="52" y="66" width="24" height="138" fill="#54341a"/>
+  <rect x="164" y="66" width="24" height="138" fill="#54341a"/>
+  <rect x="30" y="62" width="34" height="34" rx="14" fill="#d9b36c" stroke="#6e521f" stroke-width="3"/>
+  <rect x="176" y="62" width="34" height="34" rx="14" fill="#d9b36c" stroke="#6e521f" stroke-width="3"/>
+  <rect x="30" y="174" width="34" height="34" rx="14" fill="#d9b36c" stroke="#6e521f" stroke-width="3"/>
+  <rect x="176" y="174" width="34" height="34" rx="14" fill="#d9b36c" stroke="#6e521f" stroke-width="3"/>
+  <g transform="rotate(-3 120 108)">
+    <ellipse cx="120" cy="108" rx="62" ry="30" fill="#b5533c" stroke="#fff8e6" stroke-width="4"/>
+    <text x="120" y="105" font-size="19" font-weight="bold" fill="#fff8e6" text-anchor="middle">LISBOA</text>
+    <text x="120" y="122" font-size="9" letter-spacing="2" fill="#fff8e6" text-anchor="middle">PRÓXIMO DESTINO</text>
+  </g>
+  <g transform="rotate(-11 66 158)">
+    <ellipse cx="66" cy="158" rx="34" ry="20" fill="#2e7d6b" stroke="#fff8e6" stroke-width="3"/>
+    <text x="66" y="163" font-size="12" font-weight="bold" fill="#fff8e6" text-anchor="middle">KYOTO</text>
+  </g>
+  <g transform="rotate(9 178 156)">
+    <circle cx="178" cy="156" r="26" fill="#3a6ea5" stroke="#fff8e6" stroke-width="3"/>
+    <text x="178" y="160" font-size="10" font-weight="bold" fill="#fff8e6" text-anchor="middle">CUSCO</text>
+  </g>
+  <rect x="102" y="150" width="36" height="24" rx="5" fill="#e3c078" stroke="#6e521f" stroke-width="3"/>
+  <circle cx="120" cy="159" r="5" fill="#4a2f18"/>
+</svg>
